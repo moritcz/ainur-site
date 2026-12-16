@@ -1,0 +1,22 @@
+{
+  "name": "ainur-portfolio",
+  "private": true,
+  "version": "0.0.0",
+  "license": "Apache-2.0",
+  "packageManager": "bun@1.4.2",
+  "type": "module",
+  "workspaces": [
+    "website",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run --cwd website dev",
+    "build": "bun run --cwd website build",
+    "preview": "bun run --cwd website preview",
+    "check": "bun run typecheck && bun run lint && bun run build",
+    "typecheck": "bun run --cwd website typecheck",
+    "lint": "bun run --cwd website lint",
+    "theme": "bun scripts/theme.mjs",
+    "deploy": "bun run check && bun run --cwd website deploy"
+  }
+}

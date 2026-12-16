@@ -1,0 +1,10 @@
+{
+  "website": {
+    "brand": "#8CCFB9",
+    "radius": 0.75,
+    "font": {
+      "family": "'Inter Variable', 'Noto Sans KR Variable'",
+      "package": "@fontsource-variable/inter"
+    }
+  }
+}
