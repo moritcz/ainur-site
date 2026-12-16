@@ -22,7 +22,7 @@ export function OriginBoard() {
     <figure>
       <ul className="grid gap-3 sm:grid-cols-3">
         {originGroups.map((group) => (
-          <li key={group.key} className={cn('rounded-2xl p-5 text-neutral-900', originTone[group.key])}>
+          <li key={group.key} className={cn('rounded-lg p-5 text-neutral-900', originTone[group.key])}>
             <p className="text-5xl font-semibold tracking-tight tabular-nums">10</p>
             <p lang="ko" className="mt-4 text-lg font-semibold">
               {group.ko}
@@ -48,7 +48,7 @@ export function MascotBoard() {
         {wordClassGroups.map((group) => (
           <li
             key={group.ko}
-            className={cn('flex flex-col items-center rounded-2xl p-3 text-center text-neutral-900', mascotTone[group.mascot])}
+            className={cn('flex flex-col items-center rounded-lg p-3 text-center text-neutral-900', mascotTone[group.mascot])}
           >
             <picture>
               <source media="(prefers-reduced-motion: reduce)" srcSet={assetUrl(`images/mascots/${group.mascot}.png`)} />

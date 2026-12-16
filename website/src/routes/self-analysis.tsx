@@ -18,14 +18,13 @@ export default function SelfAnalysis() {
     <>
       <PageMeta
         path="/"
-        title="Айнұр — жеке даму стратегиясы 2027–2031"
+        title="Айнұр Алмазқызы — жеке даму стратегиясы 2027–2031"
         description="Шетел филологиясы бағытының 2-курс студенті Айнұрдың жеке даму стратегиясы: SWOT-талдау, SMART-мақсаттар, цифрлық портфолио және жол картасы."
       />
       <SiteHeader current="/" />
       <main id="main-content">
         <IntroHero
           eyebrow="Жеке даму стратегиясы · 2027–2031"
-          title={profile.name}
           role={studySummary}
           art="mountains"
           caption={
@@ -75,7 +74,7 @@ export default function SelfAnalysis() {
         </div>
 
         <section id="swot" aria-labelledby="swot-title" className="anchor-offset site-container space-y-10 py-16 sm:py-24">
-          <SectionHeading id="swot-title" eyebrow="01 / SWOT-талдау" title="Неден бастаймын">
+          <SectionHeading id="swot-title" eyebrow="01 / SWOT-талдау" title="Неден" accent="бастаймын">
             <p>
               Таңдаған мамандығым мен еңбек нарығына жасалған талдау. Әр блокта бес фактор бар, белгілер ЖДН
               модульдерімен байланысын көрсетеді.

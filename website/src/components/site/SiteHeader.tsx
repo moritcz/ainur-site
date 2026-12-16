@@ -19,11 +19,11 @@ export default function SiteHeader({ current }: { current: PagePath }) {
   }, [current])
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-background/80 backdrop-blur-xl">
+    <header className="dark sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur-xl">
       <div className="site-container flex h-16 items-center gap-4">
         <Link
           to="/"
-          className="rounded-sm text-sm font-semibold tracking-[0.24em] outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+          className="rounded-sm font-serif text-lg tracking-[0.12em] outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
           aria-label={`${profile.name} — басты бет`}
         >
           {profile.wordmark}
@@ -43,7 +43,7 @@ export default function SiteHeader({ current }: { current: PagePath }) {
           href={profile.phone.whatsapp}
           target="_blank"
           rel="noopener noreferrer"
-          className={buttonVariants({ size: 'sm' })}
+          className={cn(buttonVariants({ variant: 'outline', size: 'sm' }), 'rounded-full')}
         >
           <MessageCircle aria-hidden="true" />
           WhatsApp
@@ -66,7 +66,8 @@ export default function SiteHeader({ current }: { current: PagePath }) {
 
 function navLinkClass({ isActive }: { isActive: boolean }) {
   return cn(
-    'shrink-0 rounded-full px-3.5 py-1.5 text-sm whitespace-nowrap transition-colors outline-none focus-visible:ring-3 focus-visible:ring-ring/50',
-    isActive ? 'bg-secondary text-foreground' : 'text-muted-foreground hover:text-foreground',
+    'relative shrink-0 rounded-sm px-3 py-2 text-sm whitespace-nowrap transition-colors outline-none focus-visible:ring-3 focus-visible:ring-ring/50',
+    'after:absolute after:inset-x-3 after:-bottom-px after:h-0.5 after:rounded-full after:bg-brand after:transition-opacity',
+    isActive ? 'text-foreground after:opacity-100' : 'text-muted-foreground after:opacity-0 hover:text-foreground',
   )
 }

@@ -4,34 +4,29 @@ import { cn } from '@/lib/utils'
 
 export default function SwotGrid() {
   return (
-    <div className="grid gap-4 md:grid-cols-2">
+    <div className="grid gap-px overflow-hidden border border-border bg-border md:grid-cols-2">
       {swot.map((block) => (
         <article
           key={block.letter}
           aria-labelledby={`swot-${block.letter}`}
-          className={cn(
-            'relative overflow-hidden rounded-3xl border border-border bg-card p-6 sm:p-8',
-            block.letter === 'S' && 'glow-brand',
-          )}
+          className={cn('p-6 sm:p-10', block.letter === 'W' || block.letter === 'O' ? 'bg-accent' : 'bg-card')}
         >
-          <div className="flex items-start justify-between gap-6">
-            <h3 id={`swot-${block.letter}`} className="text-xl font-semibold tracking-tight">
-              {block.title}
-            </h3>
-            <span aria-hidden="true" className="-mt-2 text-6xl leading-none font-bold text-brand">
+          <h3 id={`swot-${block.letter}`} className="flex items-baseline gap-4 font-serif text-2xl tracking-[-0.01em] sm:text-3xl">
+            <span aria-hidden="true" className="text-5xl leading-none text-brand italic sm:text-6xl">
               {block.letter}
             </span>
-          </div>
-          <ol className="mt-6 space-y-5">
-            {block.factors.map((factor, index) => (
-              <li key={factor.text} className="grid grid-cols-[1.75rem_1fr] gap-3 text-sm leading-6">
-                <span className="text-muted-foreground tabular-nums">{String(index + 1).padStart(2, '0')}</span>
+            {block.title}
+          </h3>
+          <ul className="mt-6 space-y-4">
+            {block.factors.map((factor) => (
+              <li key={factor.text} className="grid grid-cols-[0.75rem_1fr] gap-3 text-[0.95rem] leading-6">
+                <span aria-hidden="true" className="mt-2.5 size-1.5 rounded-full bg-brand" />
                 <div>
                   <p>{factor.text}</p>
                   {factor.tags && (
                     <div className="mt-2 flex flex-wrap gap-1.5">
                       {factor.tags.map((tag) => (
-                        <Badge key={tag} variant="outline" className="border-brand/40 text-brand">
+                        <Badge key={tag} variant="outline" className="border-brand/35 bg-card/60 text-brand">
                           {modules[tag]}
                         </Badge>
                       ))}
@@ -40,7 +35,7 @@ export default function SwotGrid() {
                 </div>
               </li>
             ))}
-          </ol>
+          </ul>
         </article>
       ))}
     </div>

@@ -25,7 +25,7 @@ export default function Future() {
     <>
       <PageMeta
         path="/future"
-        title="5 жылдан кейін мен кіммін? — Айнұр"
+        title="5 жылдан кейін мен кіммін? — Айнұр Алмазқызы"
         description="2031 жылғы кәсіби портрет: халықаралық компаниядағы аудармашы. ЖДН алты модулі бойынша рефлексия, дереккөздер және академиялық адалдық декларациясы."
       />
       <SiteHeader current="/future" />
@@ -39,15 +39,15 @@ export default function Future() {
         </PageHero>
 
         <section aria-labelledby="portrait-title" className="site-container space-y-10 py-16 sm:py-24">
-          <SectionHeading id="portrait-title" eyebrow="Кәсіби портрет · 2031" title="Мамандық, табыс және үлес" />
+          <SectionHeading id="portrait-title" eyebrow="Кәсіби портрет · 2031" title="Мамандық, табыс және" accent="үлес" />
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {portrait.map((item, index) => (
               <li
                 key={item.title}
                 className={
                   index === 0
-                    ? 'glow-brand flex flex-col gap-4 rounded-3xl border border-border bg-card p-6 sm:col-span-2 lg:col-span-1'
-                    : 'flex flex-col gap-4 rounded-3xl border border-border bg-card p-6'
+                    ? 'glow-brand flex flex-col gap-4 rounded-xl border border-border bg-card p-6 sm:col-span-2 lg:col-span-1'
+                    : 'flex flex-col gap-4 rounded-xl border border-border bg-card p-6'
                 }
               >
                 <span className="text-xs tracking-[0.16em] text-muted-foreground uppercase tabular-nums">
@@ -64,8 +64,8 @@ export default function Future() {
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </NoteBlock>
-            <article className="rounded-3xl border border-border bg-card p-6 sm:p-10">
-              <h3 className="flex items-center gap-3 text-xl font-semibold tracking-tight">
+            <article className="rounded-xl border border-border bg-card p-6 sm:p-10">
+              <h3 className="flex items-center gap-3 font-serif text-2xl tracking-[-0.02em]">
                 <ShieldCheck aria-hidden="true" className="size-5 text-brand" />
                 ЖИ-ге сеніп тапсырмаймын
               </h3>
@@ -82,8 +82,8 @@ export default function Future() {
 
         <section aria-labelledby="reflection-title" className="border-y border-border bg-card/40">
           <div className="site-container space-y-10 py-16 sm:py-24">
-            <SectionHeading id="reflection-title" eyebrow="Рефлексия · 1–5 кезеңдер" title="ЖДН модульдері маған не берді" />
-            <ol className="divide-y divide-border overflow-hidden rounded-3xl border border-border bg-card">
+            <SectionHeading id="reflection-title" eyebrow="Рефлексия · 1–5 кезеңдер" title="ЖДН модульдері маған" accent="не берді" />
+            <ol className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-card">
               {reflection.map((item, index) => (
                 <li key={item.module} className="grid gap-3 p-6 md:grid-cols-[3rem_1.1fr_6rem_1.5fr] md:items-baseline md:gap-6">
                   <span className="text-sm text-muted-foreground tabular-nums">М{index + 1}</span>
@@ -100,8 +100,8 @@ export default function Future() {
         </section>
 
         <section aria-labelledby="materials-title" className="site-container space-y-10 py-16 sm:py-24">
-          <SectionHeading id="materials-title" eyebrow="Жоба материалдары" title="Дереккөздер және адалдық" />
-          <Accordion defaultValue={['honesty']} multiple className="rounded-3xl border border-border bg-card px-6 sm:px-10">
+          <SectionHeading id="materials-title" eyebrow="Жоба материалдары" title="Дереккөздер және" accent="адалдық" />
+          <Accordion defaultValue={['honesty']} multiple className="rounded-xl border border-border bg-card px-6 sm:px-10">
             <AccordionItem value="honesty">
               <AccordionTrigger className="py-6 text-lg">01 · Академиялық адалдық декларациясы</AccordionTrigger>
               <AccordionContent className="pb-8 text-base leading-7 text-muted-foreground">
@@ -121,7 +121,7 @@ export default function Future() {
                             href={link.href}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex h-full flex-col gap-1 rounded-2xl border border-border p-4 no-underline! transition-colors hover:bg-secondary"
+                            className="flex h-full flex-col gap-1 rounded-lg border border-border p-4 no-underline! transition-colors hover:bg-secondary"
                           >
                             <span className="flex items-center gap-1 font-medium text-foreground">
                               <span lang={/[가-힣]/.test(link.name) ? 'ko' : undefined}>{link.name}</span>

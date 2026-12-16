@@ -23,7 +23,7 @@ Publish only the personal data that the owner approved. The regulation forbids t
 
 ## Deployment
 
-The site is published on GitHub Pages. [Deployment](docs/DEPLOYMENT.md) gives the procedure. [AGENTS.md](AGENTS.md) defines the working rules. [UI](docs/UI.md) explains theme generation.
+The site is published on GitHub Pages. [Deployment](docs/DEPLOYMENT.md) gives the procedure. [AGENTS.md](AGENTS.md) defines the working rules. [UI](docs/UI.md) explains the design tokens and fonts.
 
 ## License
 

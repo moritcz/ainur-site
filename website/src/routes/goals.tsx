@@ -14,7 +14,7 @@ export default function Goals() {
     <>
       <PageMeta
         path="/goals"
-        title="SMART-мақсаттар: 1, 3 және 5 жыл — Айнұр"
+        title="SMART-мақсаттар: 1, 3 және 5 жыл — Айнұр Алмазқызы"
         description="Айнұрдың SMART-мақсаттары: 2027 жылы TOPIK II 3–4급 және IELTS 7.5, 2031 жылы халықаралық компанияда аудармашы. Табыс пен оқу шығынының есебі."
       />
       <SiteHeader current="/goals" />
@@ -33,8 +33,8 @@ export default function Goals() {
         </section>
 
         <section aria-labelledby="income-title" className="site-container space-y-10 pb-16 sm:pb-24">
-          <SectionHeading id="income-title" eyebrow={incomePlan.caption} title="Табысым неден құралады" />
-          <dl className="grid gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+          <SectionHeading id="income-title" eyebrow={incomePlan.caption} title="Табысым" accent="неден құралады" />
+          <dl className="grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
             {[...incomePlan.parts, incomePlan.total].map((part) => (
               <div
                 key={part.label}
@@ -46,7 +46,7 @@ export default function Goals() {
               >
                 <dt className="text-xs tracking-[0.16em] uppercase opacity-75">{part.label}</dt>
                 <dd>
-                  <span className="block text-3xl font-semibold tracking-tight tabular-nums">{part.amount}</span>
+                  <span className="block font-serif text-4xl tracking-[-0.02em] tabular-nums">{part.amount}</span>
                   <span className="mt-1 block text-sm opacity-75">{part.note}</span>
                 </dd>
               </div>
@@ -63,7 +63,7 @@ export default function Goals() {
                   Бес жылдық оқу бюджеті — {educationBudget.total}
                 </AccordionTrigger>
                 <AccordionContent>
-                  <ul className="divide-y divide-border rounded-2xl border border-border">
+                  <ul className="divide-y divide-border rounded-lg border border-border">
                     {educationBudget.rows.map((row) => (
                       <li key={row.year} className="grid grid-cols-[3.5rem_1fr_auto] gap-4 px-4 py-3 text-sm">
                         <span className="font-medium text-foreground tabular-nums">{row.year}</span>
@@ -78,9 +78,9 @@ export default function Goals() {
           </NoteBlock>
 
           <div className="grid gap-4 lg:grid-cols-2">
-            <article className="glow-brand rounded-3xl border border-border bg-card p-6 sm:p-10">
+            <article className="glow-brand rounded-xl border border-border bg-card p-6 sm:p-10">
               <p className="text-xs font-medium tracking-[0.2em] text-brand uppercase">Өз ісім</p>
-              <h3 className="mt-4 flex items-baseline gap-3 text-3xl font-semibold tracking-tight">
+              <h3 className="mt-4 flex items-baseline gap-3 font-serif text-4xl tracking-[-0.02em]">
                 {ownProject.name}
                 <span lang="ko" className="text-xl font-normal text-muted-foreground">
                   {ownProject.korean}
@@ -88,9 +88,9 @@ export default function Goals() {
               </h3>
               <p className="mt-4 leading-7 text-muted-foreground text-pretty">{ownProject.text}</p>
             </article>
-            <article className="rounded-3xl border border-border bg-card p-6 sm:p-10">
+            <article className="rounded-xl border border-border bg-card p-6 sm:p-10">
               <p className="text-xs font-medium tracking-[0.2em] text-brand uppercase">Қоғам мен экологияға үлес</p>
-              <h3 className="mt-4 text-3xl font-semibold tracking-tight">Мамандығымның пайдасы</h3>
+              <h3 className="mt-4 font-serif text-4xl tracking-[-0.02em]">Мамандығымның пайдасы</h3>
               <div className="mt-4 space-y-3 leading-7 text-muted-foreground text-pretty">
                 {contribution.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>

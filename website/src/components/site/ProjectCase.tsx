@@ -6,9 +6,9 @@ export default function ProjectCase({ project, visual }: { project: ProjectCaseD
   const titleId = `project-${project.number}`
 
   return (
-    <article aria-labelledby={titleId} className="overflow-hidden rounded-3xl border border-border bg-card">
+    <article aria-labelledby={titleId} className="overflow-hidden rounded-xl border border-border bg-card">
       <div className="grid gap-6 p-6 sm:p-10 lg:grid-cols-[6rem_1fr] lg:gap-10">
-        <span aria-hidden="true" className="outline-glyph text-7xl leading-none font-bold sm:text-8xl">
+        <span aria-hidden="true" className="font-serif text-6xl leading-none text-brand/35 italic sm:text-7xl">
           {project.number}
         </span>
         <div>
@@ -16,7 +16,7 @@ export default function ProjectCase({ project, visual }: { project: ProjectCaseD
           <p lang="ko" className="mt-4 text-lg text-muted-foreground">
             {project.titleKo}
           </p>
-          <h3 id={titleId} className="mt-1 text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+          <h3 id={titleId} className="mt-1 font-serif text-3xl leading-tight tracking-[-0.02em] text-balance sm:text-4xl">
             {project.title}
           </h3>
           <p className="mt-4 max-w-3xl leading-7 text-muted-foreground text-pretty">{project.lead}</p>
@@ -30,9 +30,11 @@ export default function ProjectCase({ project, visual }: { project: ProjectCaseD
             { term: 'Әрекеттер', text: project.actions },
             { term: 'Нәтиже', text: project.result },
           ].map((item) => (
-            <div key={item.term}>
-              <dt className="text-xs font-medium tracking-[0.2em] text-brand uppercase">{item.term}</dt>
-              <dd className="mt-2 text-sm leading-6 text-pretty">{item.text}</dd>
+            <div key={item.term} className="grid gap-2 sm:grid-cols-[7rem_1fr] sm:gap-4">
+              <dt>
+                <span className="inline-block rounded-full bg-accent px-3 py-1 text-xs font-semibold text-brand">{item.term}</span>
+              </dt>
+              <dd className="text-sm leading-6 text-pretty sm:pt-0.5">{item.text}</dd>
             </div>
           ))}
         </dl>

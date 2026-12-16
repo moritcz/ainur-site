@@ -47,7 +47,7 @@ Use TDD for behavior changes and bug fixes when a real test can catch the bug. C
 **Write only tests that catch real user or business bugs:**
 - **Yes:** Critical Playwright E2E journeys only when a real flow needs them, such as a future form that sends data.
 - **No:** Unit tests, React component/jsdom tests, CSS/markup/wording assertions, or snapshots (e.g. rendering a section or checking `className` or button text).
-- **No:** Tests for shell, build, theme, or docs scripts (e.g. testing `theme.mjs` or Markdown links).
+- **No:** Tests for shell, build, theme, or docs scripts (e.g. testing Markdown links).
 
 **Never invent custom checker scripts or gates:**
 - **Use standard tools only:** `tsc` (`typecheck`), `eslint` (`lint`), real tests, and real builds.

@@ -26,9 +26,9 @@ export default function OriginQuiz() {
 
   if (position >= quizWords.length) {
     return (
-      <div className="flex flex-col items-start gap-6 rounded-3xl border border-border bg-card p-6 sm:p-10" aria-live="polite">
+      <div className="flex flex-col items-start gap-6 rounded-xl border border-border bg-card p-6 sm:p-10" aria-live="polite">
         <p className="text-xs font-medium tracking-[0.2em] text-brand uppercase">Нәтиже</p>
-        <p className="text-4xl font-semibold tracking-tight tabular-nums sm:text-5xl">
+        <p className="font-serif text-5xl tracking-[-0.02em] tabular-nums sm:text-6xl">
           {score} / {quizWords.length}
         </p>
         <p className="max-w-md leading-7 text-muted-foreground">
@@ -46,7 +46,7 @@ export default function OriginQuiz() {
   const correctGroup = originGroups.find((group) => group.key === word.origin)
 
   return (
-    <div className="grid overflow-hidden rounded-3xl border border-border bg-card lg:grid-cols-[1fr_1.1fr]">
+    <div className="grid overflow-hidden rounded-xl border border-border bg-card lg:grid-cols-[1fr_1.1fr]">
       <div className="flex flex-col justify-between gap-10 border-b border-border p-6 sm:p-10 lg:border-r lg:border-b-0">
         <div className="flex justify-between text-sm text-muted-foreground tabular-nums">
           <span>
@@ -72,7 +72,7 @@ export default function OriginQuiz() {
               aria-pressed={answer === group.key}
               onClick={() => choose(group.key)}
               className={cn(
-                'flex items-center justify-between gap-4 rounded-2xl border border-border px-5 py-4 text-left transition-colors outline-none focus-visible:ring-3 focus-visible:ring-ring/50 enabled:hover:bg-secondary disabled:cursor-default',
+                'flex items-center justify-between gap-4 rounded-lg border border-border px-5 py-4 text-left transition-colors outline-none focus-visible:ring-3 focus-visible:ring-ring/50 enabled:hover:bg-secondary disabled:cursor-default',
                 isCorrect && 'border-brand bg-brand/15',
                 isWrongChoice && 'border-destructive bg-destructive/15',
               )}

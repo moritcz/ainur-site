@@ -10,13 +10,13 @@ Register routes in [src/routes.ts](src/routes.ts) and the navigation order in [s
 
 [react-router.config.ts](react-router.config.ts) sets `ssr: false` and prerenders every page and the 404 page. Builds produce static files in `build/client`. No production server is necessary. Refer to files in `public/` through `assetUrl` in [src/lib/site.ts](src/lib/site.ts), never with an absolute path, so that they keep the base path.
 
-The illustrations in `src/components/site/Illustrations.tsx` are inline SVG. They show no people. `public/images/mascots` holds the mascots from the owner's grammar presentation. The GIF files are animated; the PNG files are their first frames for visitors who prefer reduced motion. `public/og.png` is the link preview image (1200 × 630). Make it again when the name or the main text changes.
+The illustrations in `src/components/site/Illustrations.tsx` are inline SVG. They show no people. `public/images/mascots` holds the mascots from the owner's grammar presentation. The GIF files are animated; the PNG files are their first frames for visitors who prefer reduced motion. `public/og.jpg` is the link preview image (1200 × 630). Keep it under 300 KB, so that messengers show it. Make it again when the name or the main text changes.
 
 ## Configuration and UI
 
 [.env.example](.env.example) documents `VITE_WEBSITE_URL`. [.env.production](.env.production) holds the published value. [site.config.ts](site.config.ts) takes the base path from it.
 
-The site uses the dark theme only. Use [UI](../docs/UI.md) for theme generation. Inter is the main font. Noto Sans KR shows Korean text; it loads only the character ranges that a page uses.
+[UI](../docs/UI.md) explains the design tokens and fonts. Noto Sans KR shows Korean text; it loads only the character ranges that a page uses.
 
 Use `bun run --cwd website ui:add -- <component>` to generate primitives with the pinned shadcn CLI. Keep product compositions outside `src/components/ui`.
 

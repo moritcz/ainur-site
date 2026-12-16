@@ -18,7 +18,7 @@ export function publicUrl(path: string) {
   return websiteUrl ? new URL(path === '/' ? '' : `${path.slice(1)}/`, websiteUrl).toString() : undefined
 }
 
-/** URL of a file in `public/`, such as `og.png`, under the site's base path. */
+/** URL of a file in `public/`, such as `og.jpg`, under the site's base path. */
 export function assetUrl(file: string) {
   return `${import.meta.env.BASE_URL}${file}`
 }

@@ -16,7 +16,6 @@
     "check": "bun run typecheck && bun run lint && bun run build",
     "typecheck": "bun run --cwd website typecheck",
     "lint": "bun run --cwd website lint",
-    "theme": "bun scripts/theme.mjs",
     "deploy": "bun run check && bun run --cwd website deploy"
   }
 }

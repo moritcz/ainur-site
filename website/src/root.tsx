@@ -7,12 +7,12 @@ import '@/styles/production.css'
 
 export function Layout({ children }: { children: ReactNode }) {
   return (
-    <html lang="kk" className="dark">
+    <html lang="kk">
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="color-scheme" content="dark" />
-        <meta name="theme-color" content="#0b0b0b" />
+        <meta name="color-scheme" content="light" />
+        <meta name="theme-color" content="#18342d" />
         <link rel="icon" type="image/svg+xml" href={assetUrl('favicon.svg')} />
         <link rel="icon" href={assetUrl('favicon.ico')} sizes="32x32" />
         <link rel="apple-touch-icon" href={assetUrl('apple-touch-icon.png')} />

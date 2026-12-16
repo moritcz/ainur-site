@@ -147,3 +147,49 @@ export function StudyArt() {
     </svg>
   )
 }
+
+/** Cherry blossom branch for the corner of page heroes. Decorative only. */
+export function CherryBranch() {
+  const blossoms = [
+    [212, 40, 1], [250, 58, 0.8], [186, 74, 0.9], [150, 52, 0.7], [292, 34, 0.75], [128, 92, 0.85],
+    [96, 70, 0.6], [232, 96, 0.7], [62, 112, 0.75], [330, 62, 0.6], [270, 112, 0.55], [30, 140, 0.6],
+  ] as const
+  return (
+    <svg viewBox="0 0 360 180" aria-hidden="true" className="size-full">
+      <g fill="none" stroke="#3b2a22" strokeLinecap="round">
+        <path d="M360 18 C300 30 250 46 200 62 C150 78 100 98 0 160" strokeWidth="5" />
+        <path d="M262 44 C250 70 238 86 222 102" strokeWidth="2.6" />
+        <path d="M170 70 C150 54 132 46 108 42" strokeWidth="2.6" />
+        <path d="M120 98 C110 118 92 128 70 132" strokeWidth="2.2" />
+        <path d="M320 26 C330 44 336 56 346 70" strokeWidth="2" />
+      </g>
+      {blossoms.map(([x, y, scale]) => (
+        <g key={`${x}-${y}`} transform={`translate(${x} ${y}) scale(${scale})`}>
+          {[0, 72, 144, 216, 288].map((angle) => (
+            <ellipse key={angle} cx="0" cy="-7" rx="5.2" ry="7.4" transform={`rotate(${angle})`} fill="var(--blossom)" opacity="0.92" />
+          ))}
+          <circle r="2.6" fill="#c2566b" />
+        </g>
+      ))}
+      {[[176, 120], [300, 90], [84, 150], [240, 140]].map(([x, y]) => (
+        <ellipse key={`${x}-${y}`} cx={x} cy={y} rx="3.4" ry="5" transform={`rotate(35 ${x} ${y})`} fill="var(--blossom)" opacity="0.6" />
+      ))}
+    </svg>
+  )
+}
+
+/** Ink-wash mountain ridges for the bottom of the contact band. Decorative only. */
+export function InkHills() {
+  return (
+    <svg viewBox="0 0 800 160" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" className="size-full">
+      <path d="M0 120 C80 96 130 70 200 84 C260 96 300 58 360 50 C420 42 470 80 540 74 C610 68 660 36 720 44 C760 50 790 64 800 70 L800 160 L0 160 Z" fill="oklch(0.85 0.03 160 / 0.45)" />
+      <path d="M0 140 C90 118 160 104 240 112 C320 120 380 92 450 90 C540 88 600 118 680 108 C740 100 780 94 800 96 L800 160 L0 160 Z" fill="oklch(0.78 0.035 160 / 0.45)" />
+      <g fill="oklch(0.55 0.04 160 / 0.5)">
+        <path d="M620 108 l8 -22 l8 22 z" />
+        <path d="M640 110 l6 -16 l6 16 z" />
+        <path d="M700 104 l9 -26 l9 26 z" />
+        <path d="M150 122 l7 -20 l7 20 z" />
+      </g>
+    </svg>
+  )
+}

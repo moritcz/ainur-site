@@ -19,14 +19,13 @@ export default function Portfolio() {
     <>
       <PageMeta
         path="/portfolio"
-        title="Айнұр — цифрлық портфолио"
+        title="Айнұр Алмазқызы — цифрлық портфолио"
         description="Шетел филологиясы бағытының студенті Айнұрдың портфолиосы: корей тілі (TOPIK 2급) және ағылшын тілі (IELTS 5.5), корей лексикасы мен грамматикасы бойынша екі жоба."
       />
       <SiteHeader current="/portfolio" />
       <main id="main-content">
         <IntroHero
           eyebrow="03 / Цифрлық портфолио"
-          title={profile.name}
           role="Шетел филологиясы · корей және ағылшын тілдері"
           art="study"
           caption={
@@ -62,14 +61,14 @@ export default function Portfolio() {
 
         <section id="about" aria-labelledby="about-title" className="anchor-offset site-container py-16 sm:py-24">
           <div className="grid gap-10 lg:grid-cols-[1fr_1.2fr] lg:gap-16">
-            <SectionHeading id="about-title" eyebrow="01 / Мен туралы" title="Мен туралы" />
+            <SectionHeading id="about-title" eyebrow="01 / Мен туралы" title="Мен" accent="туралы" />
             <div className="space-y-5 text-lg leading-8 text-pretty">
               {about.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </div>
           </div>
-          <dl className="mt-12 grid gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+          <dl className="mt-12 grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
             {[
               { icon: BookOpen, term: 'Бағыт', value: profile.program },
               { icon: GraduationCap, term: 'Курс және топ', value: `${profile.course}, ${profile.group}` },
@@ -87,15 +86,15 @@ export default function Portfolio() {
 
         <section id="skills" aria-labelledby="skills-title" className="anchor-offset border-y border-border bg-card/40">
           <div className="site-container py-16 sm:py-24">
-            <SectionHeading id="skills-title" eyebrow="02 / Дағдылар" title="Дағдылар" />
+            <SectionHeading id="skills-title" eyebrow="02 / Дағдылар" title="Менің" accent="дағдыларым" />
             <div className="mt-12 grid gap-4 lg:grid-cols-3">
-              <article className="glow-brand rounded-3xl border border-border bg-card p-6 sm:p-8">
+              <article className="glow-brand rounded-xl border border-border bg-card p-6 sm:p-8">
                 <h3 className="text-sm font-medium tracking-[0.16em] text-muted-foreground uppercase">Тілдер</h3>
                 <div className="mt-6">
                   <LanguageMeters />
                 </div>
               </article>
-              <article className="rounded-3xl border border-border bg-card p-6 sm:p-8">
+              <article className="rounded-xl border border-border bg-card p-6 sm:p-8">
                 <h3 className="text-sm font-medium tracking-[0.16em] text-muted-foreground uppercase">Бағдарламалар</h3>
                 <ul className="mt-6 flex flex-wrap gap-2">
                   {profile.software.map((item) => (
@@ -105,7 +104,7 @@ export default function Portfolio() {
                   ))}
                 </ul>
               </article>
-              <article className="rounded-3xl border border-border bg-card p-6 sm:p-8">
+              <article className="rounded-xl border border-border bg-card p-6 sm:p-8">
                 <h3 className="text-sm font-medium tracking-[0.16em] text-muted-foreground uppercase">Жеке қасиеттер</h3>
                 <ul className="mt-6 space-y-3">
                   {profile.qualities.map((quality) => (
@@ -129,7 +128,7 @@ export default function Portfolio() {
         </section>
 
         <section id="projects" aria-labelledby="projects-title" className="anchor-offset site-container space-y-8 py-16 sm:py-24">
-          <SectionHeading id="projects-title" eyebrow="03 / Жобалар" title="Менің жобаларым">
+          <SectionHeading id="projects-title" eyebrow="03 / Жобалар" title="Менің" accent="жобаларым">
             <p>Корей тілінің лексикасы мен грамматикасы бойынша оқу жұмыстары: міндет — әрекеттер — нәтиже.</p>
           </SectionHeading>
           <ProjectCase project={vocabularyProject} visual={<OriginBoard />} />
@@ -137,7 +136,7 @@ export default function Portfolio() {
         </section>
 
         <section aria-labelledby="quiz-title" className="site-container space-y-8 pb-16 sm:pb-24">
-          <SectionHeading id="quiz-title" eyebrow="Жобамнан жасалған жаттықтырғыш" title="Сөздің шығу тегін тап">
+          <SectionHeading id="quiz-title" eyebrow="Жобамнан жасалған жаттықтырғыш" title="Сөздің шығу тегін" accent="тап">
             <p>Бірінші жобамдағы 30 сөз: төл сөз бе, қытай тілінен енген бе, әлде кірме сөз бе?</p>
           </SectionHeading>
           <OriginQuiz />

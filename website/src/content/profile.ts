@@ -3,6 +3,7 @@
 
 export const profile = {
   name: 'Айнұр',
+  familyName: 'Алмазқызы',
   wordmark: 'AINUR',
   course: '2-курс',
   group: '201 топ',

@@ -20,7 +20,7 @@ export default function Roadmap() {
     <>
       <PageMeta
         path="/roadmap"
-        title="2027 жылғы жол картасы — Айнұр"
+        title="2027 жылғы жол картасы — Айнұр Алмазқызы"
         description="12 айлық жол картасы: курстар, дағдылар, өлшенетін нәтижелер, тоқсан сайынғы бақылау нүктелері және теңгемен есептелген жылдық бюджет."
       />
       <SiteHeader current="/roadmap" />
@@ -33,13 +33,13 @@ export default function Roadmap() {
         </PageHero>
 
         <section aria-labelledby="quarters-title" className="site-container space-y-10 py-16 sm:py-24">
-          <SectionHeading id="quarters-title" eyebrow="Бақылау нүктелері" title="Тоқсан сайын тексеремін" />
+          <SectionHeading id="quarters-title" eyebrow="Бақылау нүктелері" title="Тоқсан сайын" accent="тексеремін" />
           <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {quarters.map((quarter) => (
-              <li key={quarter.name} className="flex flex-col gap-4 rounded-3xl border border-border bg-card p-6">
+              <li key={quarter.name} className="flex flex-col gap-4 rounded-xl border border-border bg-card p-6">
                 <div>
                   <p className="text-xs tracking-[0.16em] text-muted-foreground uppercase">{quarter.deadline}</p>
-                  <h3 className="mt-2 text-2xl font-semibold tracking-tight">{quarter.name}</h3>
+                  <h3 className="mt-2 font-serif text-3xl tracking-[-0.02em]">{quarter.name}</h3>
                 </div>
                 <p className="flex-1 text-sm leading-6 text-pretty">{quarter.result}</p>
                 <p className="border-t border-border pt-4 text-sm font-medium text-brand tabular-nums">{quarter.money}</p>
@@ -49,8 +49,8 @@ export default function Roadmap() {
         </section>
 
         <section aria-labelledby="months-title" className="site-container space-y-10 pb-16 sm:pb-24">
-          <SectionHeading id="months-title" eyebrow="12 ай" title="Ай сайынғы жоспар" />
-          <div className="hidden overflow-hidden rounded-3xl border border-border bg-card md:block">
+          <SectionHeading id="months-title" eyebrow="12 ай" title="Ай сайынғы" accent="жоспар" />
+          <div className="hidden overflow-hidden rounded-xl border border-border bg-card md:block">
             <Table>
               <TableHeader>
                 <TableRow className="hover:bg-transparent">
@@ -80,7 +80,7 @@ export default function Roadmap() {
           </div>
           <ol className="grid gap-3 md:hidden">
             {roadmapMonths.map((month) => (
-              <li key={month.month} className="rounded-2xl border border-border bg-card p-5">
+              <li key={month.month} className="rounded-lg border border-border bg-card p-5">
                 <div className="flex items-baseline justify-between gap-4">
                   <h3 className="text-lg font-semibold">{month.month}</h3>
                   <span className="text-sm text-muted-foreground tabular-nums">{tenge.format(month.cost)} ₸</span>
@@ -94,15 +94,15 @@ export default function Roadmap() {
             ))}
           </ol>
 
-          <dl className="grid gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-3">
+          <dl className="grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-3">
             <div className="bg-brand p-6 text-brand-foreground">
               <dt className="text-xs tracking-[0.16em] uppercase opacity-75">Жылдық бюджет</dt>
-              <dd className="mt-6 text-3xl font-semibold tracking-tight tabular-nums">{tenge.format(yearCost)} ₸</dd>
+              <dd className="mt-6 font-serif text-4xl tracking-[-0.02em] tabular-nums">{tenge.format(yearCost)} ₸</dd>
             </div>
             <div className="bg-card p-6">
               <dt className="text-xs tracking-[0.16em] text-muted-foreground uppercase">Қаржыландыру көзі</dt>
               <dd className="mt-6">
-                <span className="block text-3xl font-semibold tracking-tight tabular-nums">{tenge.format(yearSaving)} ₸</span>
+                <span className="block font-serif text-4xl tracking-[-0.02em] tabular-nums">{tenge.format(yearSaving)} ₸</span>
                 <span className="mt-1 block text-sm text-muted-foreground">
                   Жеке жинақ: 12 × {tenge.format(monthlySaving)} ₸
                 </span>
@@ -111,7 +111,7 @@ export default function Roadmap() {
             <div className="bg-card p-6">
               <dt className="text-xs tracking-[0.16em] text-muted-foreground uppercase">Резерв</dt>
               <dd className="mt-6">
-                <span className="block text-3xl font-semibold tracking-tight tabular-nums">
+                <span className="block font-serif text-4xl tracking-[-0.02em] tabular-nums">
                   {tenge.format(yearSaving - yearCost)} ₸
                 </span>
                 <span className="mt-1 block text-sm text-muted-foreground">Шығыстарды әр тоқсан соңында салыстырамын</span>
@@ -121,8 +121,8 @@ export default function Roadmap() {
         </section>
 
         <section aria-labelledby="requirements-title" className="site-container grid gap-4 pb-16 sm:pb-24 lg:grid-cols-[1fr_1.4fr]">
-          <article className="rounded-3xl border border-border bg-card p-6 sm:p-10">
-            <h2 id="requirements-title" className="text-xl font-semibold tracking-tight">
+          <article className="rounded-xl border border-border bg-card p-6 sm:p-10">
+            <h2 id="requirements-title" className="font-serif text-2xl tracking-[-0.02em]">
               Жоспарға міндетті түрде енгізілді
             </h2>
             <ul className="mt-6 space-y-4">

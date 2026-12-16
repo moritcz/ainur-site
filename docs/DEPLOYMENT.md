@@ -31,4 +31,4 @@ The first time, enable the site in the repository on GitHub: Settings, Pages, Bu
 
 ## After a deploy
 
-Open each of the five pages, the WhatsApp link, and an unknown path. To check the link preview, send the address in a messenger. Messengers cache previews, so a changed `og.png` can appear later.
+Open each of the five pages, the WhatsApp link, and an unknown path. To check the link preview, send the address in a messenger. Messengers cache previews, so a changed `og.jpg` can appear later.

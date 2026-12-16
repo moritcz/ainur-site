@@ -4,16 +4,9 @@
 
 ## Theme tokens
 
-Edit [theme.json](../theme.json), then generate the CSS:
+The design follows the example sites of the course: warm rice-paper background, ink text, Korean celadon green, and cherry blossom pink for small marks. Edit the tokens in `website/src/styles/global.css`. `:root` holds the light page tokens. `.dark` holds the deep celadon tokens of the header and page heroes; a region inside `.dark` uses them. Keep normal text at WCAG AA contrast (4.5:1) in both sets.
 
-```bash
-bun run theme
-bun run theme -- --check
-```
-
-The generator updates marked sections of application CSS and the website font import. Do not edit those sections manually. Use the configuration and [generator](../scripts/theme.mjs) for supported values and contrast rules.
-
-Add the chosen font package to the application before you run the generator. The generator does not install dependencies.
+Headings use Playfair (`font-serif`), body text uses Inter, and Korean text uses Noto Sans KR. Do not switch headings to Playfair Display: it has no ә, ғ, қ, ң, ө, ү, or һ.
 
 ## Components and layout
 
