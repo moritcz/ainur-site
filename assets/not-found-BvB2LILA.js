@@ -1,0 +1,1 @@
+import{o as e,t}from"./jsx-runtime-DAynHQJ0.js";import{t as n}from"./StatusMessage-CKeQy9Bv.js";var r=t(),i=e(function(){return r.jsxs(r.Fragment,{children:[r.jsx(`title`,{children:`Бет табылмады — Айнұр`}),r.jsx(`meta`,{name:`robots`,content:`noindex`}),r.jsx(n,{title:`Бет табылмады`,text:`Мұндай бет жоқ. Мүмкін, оның мекенжайы өзгерген шығар.`})]})});export{i as default};
